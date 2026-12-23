@@ -1,0 +1,15 @@
+[package]
+name = "ssp-driver-d69"
+description = "sub-screen-player driver for the MiraBox D69 6.9-inch USB display"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+authors.workspace = true
+
+[dependencies]
+ssp-core.workspace = true
+tracing.workspace = true
+
+[lints]
+workspace = true

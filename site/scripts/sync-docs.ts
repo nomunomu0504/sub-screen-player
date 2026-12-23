@@ -26,6 +26,7 @@ const published: Record<string, string> = {
 	'docs/architecture.md': 'architecture',
 	'docs/adding-a-device.md': 'adding-a-device',
 	'docs/devices/d92.md': 'devices/d92',
+	'docs/devices/d69.md': 'devices/d69',
 	'CONTRIBUTING.md': 'contributing',
 	'SECURITY.md': 'security',
 };
@@ -38,6 +39,8 @@ const sidebarLabels: Record<string, string> = {
 	'ja/security': 'セキュリティ',
 	'devices/d92': 'D92',
 	'ja/devices/d92': 'D92',
+	'devices/d69': 'D69',
+	'ja/devices/d69': 'D69',
 };
 
 const japanese = (path: string) => path.replace(/\.md$/, '.ja.md');

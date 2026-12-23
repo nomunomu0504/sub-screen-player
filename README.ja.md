@@ -23,6 +23,7 @@ macOS・Linux・Windows から操作するためのツールです。単一バ�
 | ディスプレイ | パネル | USB ID | 状況 |
 |---|---|---|---|
 | upHere D92 / MiraBox D92 (9.2 インチ) | 1920x462 | `2100:0006` (HID) | macOS・Linux・Windows（ARM64）で確認済み: 最大 60fps のライブ表示、保存画像、明るさ、電源（[詳細](docs/devices/d92.ja.md#確認済みの環境)） |
+| MiraBox D69 (6.9 インチ) | 1280x480 | `2100:0027` (HID) | macOS で確認済み: 最大 56fps のライブ表示、電源（[詳細](docs/devices/d69.ja.md#確認済みの内容)） |
 
 ほかの機種を使いたい場合は [機種の追加方法](docs/adding-a-device.ja.md) を参照してください。
 書く必要があるのは機種固有のプロトコル部分だけで、それ以外は共通です。
@@ -328,6 +329,7 @@ curl --data-binary @photo.png "http://127.0.0.1:7920/api/v1/displays/default/ima
 - [機種の追加方法](docs/adding-a-device.ja.md)
 - [HTTP / WebSocket API](docs/api.ja.md)
 - [D92 プロトコルメモ](docs/devices/d92.ja.md)
+- [D69 プロトコルメモ](docs/devices/d69.ja.md)
 - [コントリビュートの手引き](CONTRIBUTING.ja.md)
 
 ## ライセンス

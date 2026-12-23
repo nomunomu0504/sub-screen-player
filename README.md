@@ -23,6 +23,7 @@ screen through the daemon's HTTP and WebSocket API.
 | Display | Panel | USB id | Status |
 |---|---|---|---|
 | upHere D92 / MiraBox D92 (9.2") | 1920x462 | `2100:0006` (HID) | Tested on macOS, Linux and Windows (ARM64): live frames at up to 60 fps, saved images, brightness, power ([details](docs/devices/d92.md#tested-platforms)) |
+| MiraBox D69 (6.9") | 1280x480 | `2100:0027` (HID) | Tested on macOS: live frames at up to 56 fps, power ([details](docs/devices/d69.md#what-is-verified)) |
 
 Have another display? See [Adding a device](docs/adding-a-device.md). Only the
 device-specific protocol has to be written; everything else is shared.
@@ -341,6 +342,7 @@ Every document is available in English and Japanese (switch with the link at the
 - [Adding a device](docs/adding-a-device.md)
 - [HTTP / WebSocket API](docs/api.md)
 - [D92 protocol notes](docs/devices/d92.md)
+- [D69 protocol notes](docs/devices/d69.md)
 - [Contributing](CONTRIBUTING.md)
 
 ## License

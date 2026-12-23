@@ -71,7 +71,7 @@ export default defineConfig({
 				{
 					label: 'Displays',
 					translations: { ja: '対応ディスプレイ' },
-					items: ['devices/d92'],
+					items: ['devices/d92', 'devices/d69'],
 				},
 				{
 					label: 'Development',

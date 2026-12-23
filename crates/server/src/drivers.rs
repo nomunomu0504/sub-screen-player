@@ -10,6 +10,7 @@ use ssp_core::{DriverSelection, Registry};
 pub fn registry(selection: &DriverSelection) -> ssp_core::Result<Registry> {
     let mut registry = Registry::new();
     registry.register(ssp_driver_d92::D92Driver);
+    registry.register(ssp_driver_d69::D69Driver);
     registry.select(selection)?;
     Ok(registry)
 }

@@ -2,6 +2,7 @@
 resolver = "3"
 members = [
     "crates/core",
+    "crates/drivers/d69",
     "crates/drivers/d92",
     "crates/server",
     "crates/cli",
@@ -17,6 +18,7 @@ authors = ["sub-screen-player contributors"]
 [workspace.dependencies]
 # Crates of this workspace
 ssp-core = { path = "crates/core", version = "0.11.0" }
+ssp-driver-d69 = { path = "crates/drivers/d69", version = "0.11.0" }
 ssp-driver-d92 = { path = "crates/drivers/d92", version = "0.11.0" }
 ssp-server = { path = "crates/server", version = "0.11.0" }
 

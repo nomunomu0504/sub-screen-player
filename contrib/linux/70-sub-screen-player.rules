@@ -10,3 +10,6 @@
 
 # upHere / MiraBox D92 (9.2", 1920x462)
 SUBSYSTEM=="hidraw", ATTRS{idVendor}=="2100", ATTRS{idProduct}=="0006", MODE="0660", GROUP="plugdev", TAG+="uaccess"
+
+# MiraBox D69 (6.9", 1280x480)
+SUBSYSTEM=="hidraw", ATTRS{idVendor}=="2100", ATTRS{idProduct}=="0027", MODE="0660", GROUP="plugdev", TAG+="uaccess"
